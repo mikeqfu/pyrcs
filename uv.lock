@@ -1626,7 +1626,7 @@ wheels = [
 
 [[package]]
 name = "pyhelpers"
-version = "2.5.3"
+version = "2.5.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -1637,9 +1637,9 @@ dependencies = [
     { name = "shapely" },
     { name = "sqlalchemy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8e/a9/ea85bafa5b71db98b8b9bae69bfd9e89fdb02f00903ccba495c10ea74de6/pyhelpers-2.5.3.tar.gz", hash = "sha256:4325677da2f914c6586fd2e794bc763786d5c00b1976eacf040b1f171bd044ae", size = 242858, upload-time = "2026-09-20T21:29:15.615Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/1e/a83fe337a5c2bd0cef0658fd61a24c6620e49c26498775213a8d2823df1d/pyhelpers-2.5.4.tar.gz", hash = "sha256:e19a47eb9a48cd31eb88fb9018fe6c680f8281a1b4485911760f728027db6ec7", size = 245269, upload-time = "2026-11-20T17:01:26.147Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/39/228c2ac80b4a124af4c172a96fdddbb8da7f963a576005356977346947d3/pyhelpers-2.5.3-py3-none-any.whl", hash = "sha256:abaa5f946d7ca4c92a9e752c2f42c2d5daf037307132b949a1f5b57d1a478542", size = 250561, upload-time = "2026-09-20T21:29:14.01Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/56/922e0de814ef7c18accccdcb8c0dd6031e80cf00eb4dc633f1d08b6fc772/pyhelpers-2.5.4-py3-none-any.whl", hash = "sha256:be89fe15b976ea656b0ade279f37264d1991d14ea984a4efae4e288dfb81f279", size = 252531, upload-time = "2026-11-20T17:01:24.583Z" },
 ]
 
 [[package]]
