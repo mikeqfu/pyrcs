@@ -83,8 +83,9 @@ Changelog = "https://github.com/mikeqfu/pyrcs/blob/master/CHANGELOG.md"
 # -----------------------
 [dependency-groups]
 docs = [
+    "docutils>=0.23.1",
     "furo",
-    "sphinx>=9.1.1",
+    "sphinx>=9.2.0",
     "sphinx-copybutton",
     "sphinx-new-tab-link",
     "sphinx-toggleprompt"
@@ -117,6 +118,10 @@ required-environments = [
     "sys_platform == 'linux' and platform_machine == 'x86_64'",
     "sys_platform == 'win32' and platform_machine == 'AMD64'",
 ]
+
+[tool.uv.dependency-groups]
+docs = { requires-python = ">=3.13" }
+dev = { requires-python = ">=3.13" }
 
 
 # -------------------
