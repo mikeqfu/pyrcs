@@ -65,7 +65,7 @@ classifiers = [
     "Operating System :: POSIX :: Linux"
 ]
 dependencies = [
-    "pyhelpers~=2.5.3",
+    "pyhelpers~=2.5.4",
     "beautifulsoup4",
     "curl-cffi",
 ]
@@ -84,7 +84,7 @@ Changelog = "https://github.com/mikeqfu/pyrcs/blob/master/CHANGELOG.md"
 [dependency-groups]
 docs = [
     "furo",
-    "sphinx",
+    "sphinx>=9.1.1",
     "sphinx-copybutton",
     "sphinx-new-tab-link",
     "sphinx-toggleprompt"
